@@ -1,4 +1,5 @@
 # BetterEzWebsAndGaps
+Inspired by [EzGapsAndGaps](https://modrinth.com/plugin/ezwebsandgaps)
 
 A Paper plugin that adds customizable shaped crafting recipes for golden apples and cobwebs, with an in-game GUI editor and YAML config support.
 
