@@ -1,0 +1,27 @@
+name: BetterEzWebsAndGaps
+version: '${version}'
+description: Custom crafting recipes for golden apples and cobwebs with an in-game editor.
+author: kai295
+website: https://github.com/realkai295/BetterEzWebsAndGaps
+
+main: org.kai295.betterEzWebsAndGaps.BetterEzWebsAndGaps
+api-version: '1.21'
+load: POSTWORLD
+
+commands:
+  bewag:
+    description: Manage custom golden apple and cobweb recipes.
+    usage: /<command> [edit|reload|list] [recipe]
+    aliases: [betterezwebsandgaps, websandgaps]
+    permission: betterezwebsandgaps.use
+
+permissions:
+  betterezwebsandgaps.use:
+    description: Allows use of the /bewag command.
+    default: op
+  betterezwebsandgaps.edit:
+    description: Allows editing recipes through the GUI.
+    default: op
+  betterezwebsandgaps.reload:
+    description: Allows reloading recipes from config.
+    default: op

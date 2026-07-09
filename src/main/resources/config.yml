@@ -1,0 +1,23 @@
+recipes:
+  golden_apple:
+    enabled: true
+    result: GOLDEN_APPLE
+    amount: 1
+    shape:
+      - " G "
+      - "GPG"
+      - " G "
+    ingredients:
+      G: GOLD_INGOT
+      P: APPLE
+
+  cobweb:
+    enabled: true
+    result: COBWEB
+    amount: 1
+    shape:
+      - "SAS"
+      - "ASA"
+      - "SAS"
+    ingredients:
+      S: STRING
